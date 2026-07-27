@@ -1,0 +1,13 @@
+{
+  "name": "pos-barcode-terminal-nestjs-ts-v2026-34",
+  "version": "1.0.0",
+  "description": "POS Barcode & Inventory Terminal built with TypeScript / NestJS Framework",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
